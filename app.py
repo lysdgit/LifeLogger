@@ -8,10 +8,10 @@ app = Flask(__name__, static_folder='.', static_url_path='')
 CORS(app)
 
 db_config = {
-    host='sql.com',
-    user='user',
-    password='b7d0',
-    database='upload'
+    'host': 'mysql.com',
+    'user': 'user',
+    'password': 'b3e2a2ed0',
+    'database': 'upload'
 }
 
 def get_db_connection():
