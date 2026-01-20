@@ -45,7 +45,7 @@ pip install -r requirements.txt
 ```
 
 ### 3. 数据库配置
-1. 修改 `app.py` 中的 `db_config` 字典，填入您的数据库连接信息（如 host, user, password, database）。
+1. 修改 `init_db.py` 和 `app.py` 中的 `db_config` 字典，填入您的数据库连接信息（如 host, user, password, database）。
 2. 运行初始化脚本以自动创建所需的数据表：
 ```bash
 python init_db.py
